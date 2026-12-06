@@ -28,3 +28,8 @@ The site is a static single-page build; no package installation or build command
 ## Credits
 
 Concept design and frontend: **OBA Digital Studio** — Creativity into Productivity.
+
+
+## Editorial image attribution
+
+The hero fashion image is provided by [SplitShire](https://www.splitshire.com/images/fashion-editorial-black-couture-gown-portrait) and is used under the page's stated free-use-with-link license.
